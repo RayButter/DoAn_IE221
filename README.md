@@ -1,4 +1,4 @@
-# IE221 · Bán hàng theo đợt
+# IE221 - Bán hàng theo đợt
 
 Bản đầu có đăng ký, đăng nhập và quản lý sản phẩm. Nhóm dùng chung 5 bảng User, Product, SaleEvent, SaleItem và Order. Ba bảng cuối đã có cấu trúc để ghép phần đợt bán và đơn hàng.
 
@@ -37,10 +37,5 @@ Sau khi đăng nhập, gửi `Authorization: Bearer <access_token>` cho các tha
 
 Chạy kiểm thử bằng `.\.venv\Scripts\python.exe manage.py test shop`. Tài khoản PostgreSQL cần quyền tạo CSDL thử.
 
-## Phân công
 
-- Nguyên phụ trách cấu hình, CSDL, tài khoản, phân quyền, sản phẩm và slide.
-- Khang viết API tạo và xem đợt bán, đặt hàng, xem đơn, xác nhận và hủy đơn. Khang xử lý giữ hàng tối đa 5 phút và kiểm tra khi hai khách đặt món cuối.
-- X viết hai lớp giảm giá theo phần trăm và theo số tiền, kiểm thử giá và làm bộ Postman. X thống nhất với Khang cách tính đơn giá khi tạo đợt.
 
-Nhóm dự kiến có 11 API sau khi ghép bài. Hai đường dẫn /api/sales và /api/orders chưa hoạt động trong bản này.
